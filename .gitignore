@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+
+# RStudio files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large raw Baseball Reference data
+data/*raw*.xlsx
+data/*raw*.csv
+
+# Excel temp files
+~$*.xlsx
+

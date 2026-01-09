@@ -6,9 +6,9 @@
 .RData
 .Rproj.user/
 
-# Large raw Baseball Reference data
-data/*raw*.xlsx
-data/*raw*.csv
+# Ignore only very large raw dumps
+data/*raw_savant*.xlsx
+data/*raw_statcast*.xlsx
 
 # Excel temp files
 ~$*.xlsx
